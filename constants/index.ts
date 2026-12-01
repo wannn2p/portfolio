@@ -8,7 +8,7 @@ export const PROJECTS = [
     problem: "Previously, leave-of-absence and withdrawal requests were handled on paper — students filled out printed forms and staff routed them manually through each approving officer. After mapping this workflow through interviews, two separate approval flows were implemented in the existing UCL system, one for each request type.",
     description: "A module for submitting leave-of-absence and withdrawal letters, built and integrated into the existing UCL academic system.",
     features: [
-      "Two distinct disposition (approval routing) flows for leave-of-absence and withdrawal letters, across administrative staff (TU), study program, and vice dean.",
+      "Two distinct disposition (approval routing) flows for leave-of-absence and withdrawal letters, across study program administrative staff and head of study program.",
       "Status tracking that records who acted on each request and when (for example, when a letter was read), shown on each request's detail page.",
       "Threaded chat for coordinating letter revisions.",
       "In-browser signature pad (canvas-based) for document sign-off."

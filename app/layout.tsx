@@ -7,17 +7,17 @@ const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
   title: "Muhammad Ridwan | Front-End Developer — React, Next.js",
-  description: "Front-end developer (Informatics Engineering, GPA 3.74) with experience building interfaces in React.js, TypeScript, and Next.js for live university systems. Open to full-time front-end roles.",
+  description: "Front-end developer (Informatics Engineering, GPA 3.74) with experience building interfaces in React.js and Next.js for live university systems. Open to internships and full-time front-end roles.",
   openGraph: {
     title: "Muhammad Ridwan | Front-End Developer — React, Next.js",
-    description: "Front-end developer (Informatics Engineering, GPA 3.74) with experience building interfaces in React.js, TypeScript, and Next.js for live university systems. Open to full-time front-end roles.",
+    description: "Front-end developer (Informatics Engineering, GPA 3.74) with experience building interfaces in React.js and Next.js for live university systems. Open to internships and full-time front-end roles.",
     // TODO: Add image if one exists in /public
     // images: [{ url: "/og-image.png", width: 1200, height: 630 }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Muhammad Ridwan | Front-End Developer — React, Next.js",
-    description: "Front-end developer (Informatics Engineering, GPA 3.74) with experience building interfaces in React.js, TypeScript, and Next.js for live university systems. Open to full-time front-end roles.",
+    description: "Front-end developer (Informatics Engineering, GPA 3.74) with experience building interfaces in React.js and Next.js for live university systems. Open to internships and full-time front-end roles.",
     // TODO: Add image if one exists in /public
     // images: ["/twitter-image.png"],
   },

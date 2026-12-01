@@ -53,7 +53,7 @@ export default function About() {
             <div>
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 text-xs text-gray-300 font-mono mb-4">
                 <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-                Available for Full-Time Roles
+                Open to Internships &amp; Full-Time Roles
               </div>
               <h3 className="text-xl md:text-2xl font-medium text-white leading-snug mb-3">
                 Frontend-focused web developer building interactive interfaces with backend understanding.
@@ -95,7 +95,7 @@ export default function About() {
                 Universitas Ibn Khaldun Bogor
               </p>
               <p className="text-xs text-gray-500 mt-1">
-                Class of 2022 · Defended August 2026
+                Class of 2022 · Thesis defended August 2026
               </p>
             </div>
 
@@ -112,7 +112,7 @@ export default function About() {
                 </span>
               </div>
               <p className="text-xs text-gray-400 mt-1.5">
-                Thesis defended · Completing final revision
+                Graduated (yudisium completed) · Awaiting graduation ceremony
               </p>
             </div>
           </motion.div>
@@ -147,7 +147,7 @@ export default function About() {
                   // Frontend
                 </span>
                 <div className="flex flex-wrap gap-2">
-                  {["React.js", "Next.js", "TypeScript", "Tailwind CSS", "Bootstrap", "HTML", "CSS", "JavaScript"].map((t) => (
+                  {["React.js", "Next.js", "Tailwind CSS", "Bootstrap", "HTML", "CSS", "JavaScript"].map((t) => (
                     <span
                       key={t}
                       className="px-3 py-1 rounded-full text-xs font-medium bg-white/5 border border-white/15 text-gray-200 hover:border-white/40 hover:bg-white/10 transition-all"
@@ -181,7 +181,7 @@ export default function About() {
                   // Backend (working knowledge)
                 </span>
                 <div className="flex flex-wrap gap-2">
-                  {["Node.js", "Express.js", "Nest.js", "Sequelize", "PostgreSQL"].map((t) => (
+                  {["Node.js", "Express.js", "Nest.js", "TypeScript (Nest.js)", "Sequelize", "PostgreSQL"].map((t) => (
                     <span
                       key={t}
                       className="px-3 py-1 rounded-full text-xs font-medium bg-white/5 border border-white/15 text-gray-200 hover:border-white/40 hover:bg-white/10 transition-all"
