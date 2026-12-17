@@ -21,7 +21,7 @@ export default function Hero() {
           <motion.p initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, delay: 0.2 }} className="mt-8 text-gray-400 text-lg md:text-xl max-w-md leading-relaxed">
             I build web applications with a focus on{" "}
             <span className="text-white font-medium">responsive frontend interfaces</span>{" "}
-            and API integration. Recently shipped an academic module integrated into a live university system as my undergraduate thesis.
+            and API integration. Built an academic request module for my university&apos;s existing system as my undergraduate thesis.
           </motion.p>
 
           <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.5, duration: 1 }} className="mt-12 flex flex-wrap items-center gap-6">
