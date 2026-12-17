@@ -1,98 +1,526 @@
-%PDF-1.4
-%“Œ‹ž ReportLab Generated PDF document (opensource)
+%PDF-1.3
+%âãÏÓ
 1 0 obj
 <<
-/F1 2 0 R /F2 3 0 R
+/PageMode /UseNone
+/Pages 2 0 R
+/Type /Catalog
 >>
 endobj
 2 0 obj
 <<
-/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+/Count 1
+/Kids [ 3 0 R ]
+/Type /Pages
 >>
 endobj
 3 0 obj
 <<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+/Annots [ 4 0 R 5 0 R 6 0 R ]
+/Contents 7 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Parent 2 0 R
+/Resources <<
+/Font 8 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
 >>
 endobj
 4 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://linkedin.com/in/wannn2p)
->> /Border [ 0 0 0 ] /Rect [ 154.6177 752.9298 256.4434 764.0898 ] /Subtype /Link /Type /Annot
+/S /URI
+/Type /Action
+/URI (https\072\057\057linkedin\056com\057in\057wannn2p)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 154.6177 752.9298 256.4434 764.0898 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 5 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://github.com/wannn2p)
->> /Border [ 0 0 0 ] /Rect [ 264.0322 752.9298 349.8433 764.0898 ] /Subtype /Link /Type /Annot
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057wannn2p)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 264.0322 752.9298 349.8433 764.0898 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 6 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://wannn2p.vercel.app)
->> /Border [ 0 0 0 ] /Rect [ 357.4321 752.9298 440.6578 764.0898 ] /Subtype /Link /Type /Annot
+/S /URI
+/Type /Action
+/URI (https\072\057\057wannn2p\056vercel\056app)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 357.4321 752.9298 440.6578 764.0898 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 7 0 obj
 <<
-/Annots [ 4 0 R 5 0 R 6 0 R ] /Contents 11 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 10 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 
-  /Trans <<
-
->> /Type /Page
+/Length 7875
 >>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 71 775.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 20 Tf 24 TL 132.7378 0 Td (Muhammad Ridwan) Tj T* -132.7378 0 Td ET
+Q
+Q
+q
+1 0 0 1 71 764.0898 cm
+q
+.333333 .333333 .333333 rg
+BT 1 0 0 1 0 2.5 Tm /F1 9.3 Tf 11.8 TL 128.2577 0 Td (wannn2p@gmail.com | 0895321866303 | Bogor) Tj T* -128.2577 0 Td ET
+Q
+Q
+q
+1 0 0 1 71 752.2898 cm
+q
+BT 1 0 0 1 0 2.5 Tm 83.61775 0 Td 11.8 TL /F1 9.3 Tf .333333 .333333 .333333 rg (linkedin.com/in/wannn2p) Tj ( | ) Tj (github.com/wannn2p) Tj ( | ) Tj (wannn2p.vercel.app) Tj T* -83.61775 0 Td ET
+Q
+Q
+q
+1 0 0 1 71 731.2898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F2 10.5 Tf 13 TL (RINGKASAN) Tj T* ET
+Q
+Q
+q
+1 0 0 1 71 729.6898 cm
+q
+.6 w
+1 J
+.501961 .501961 .501961 RG
+n 0 0 m 453.2756 0 l S
+Q
+Q
+q
+1 0 0 1 71 678.4898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 37.9 Tm /F1 9.3 Tf 11.8 TL (Front-end developer lulusan S1 Teknik Informatika \(IPK 3,74\) dengan pengalaman membangun antarmuka) Tj T* (React.js dan Next.js pada sistem persuratan akademik untuk lingkungan kampus. Terbiasa bekerja pada) Tj T* (codebase yang sudah ada, mengintegrasikan frontend dengan REST API, dan berkontribusi pada backend) Tj T* (\(Nest.js, TypeScript\) bersama tim.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 71 657.4898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F2 10.5 Tf 13 TL (PENDIDIKAN) Tj T* ET
+Q
+Q
+q
+1 0 0 1 71 655.8898 cm
+q
+.6 w
+1 J
+.501961 .501961 .501961 RG
+n 0 0 m 453.2756 0 l S
+Q
+Q
+q
+1 0 0 1 71 640.0898 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F2 9.3 Tf 11.8 TL (Universitas Ibn Khaldun Bogor) Tj T* ET
+Q
+Q
+q
+1 0 0 1 363.2756 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 9.3 Tf 11.8 TL 40.3659 0 Td (2022 - 2026) Tj T* -40.3659 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 71 628.2898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 9.3 Tf 11.8 TL (S1 Teknik Informatika | IPK: 3,74 / 4,00 | Lulus) Tj T* ET
+Q
+Q
+q
+1 0 0 1 71 604.6898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.3 Tm /F1 9.3 Tf 11.8 TL (Skripsi: Pengembangan Modul Pengajuan Akademik Mahasiswa pada Sistem UCL \(Studi Kasus: Surat Cuti) Tj T* (dan Pengunduran Diri\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 71 583.6898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F2 10.5 Tf 13 TL (PENGALAMAN) Tj T* ET
+Q
+Q
+q
+1 0 0 1 71 582.0898 cm
+q
+.6 w
+1 J
+.501961 .501961 .501961 RG
+n 0 0 m 453.2756 0 l S
+Q
+Q
+q
+1 0 0 1 71 566.2898 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F2 9.3 Tf 11.8 TL (Web Development Intern) Tj T* ET
+Q
+Q
+q
+1 0 0 1 363.2756 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 9.3 Tf 11.8 TL 3.6588 0 Td (Sep 2025 - Jan 2026) Tj T* -3.6588 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 71 554.4898 cm
+q
+.333333 .333333 .333333 rg
+BT 1 0 0 1 0 2.5 Tm /F1 9.3 Tf 11.8 TL (Fakultas Teknik dan Sains, Universitas Ibn Khaldun Bogor) Tj T* ET
+Q
+Q
+q
+1 0 0 1 71 542.6898 cm
+q
+BT 1 0 0 1 2 2.5 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 2.5 Tm /F1 9.3 Tf 11.8 TL .5 0 Td (Mengembangkan seluruh halaman UI sistem e-office FTS menggunakan React.js dan Bootstrap.) Tj T* -0.5 0 Td ET
+Q
+Q
+q
+1 0 0 1 71 530.8898 cm
+q
+BT 1 0 0 1 2 2.5 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 2.5 Tm /F1 9.3 Tf 11.8 TL .5 0 Td (Membangun dashboard statistik surat masuk dan surat keluar \(internal dan eksternal\).) Tj T* -0.5 0 Td ET
+Q
+Q
+q
+1 0 0 1 71 507.2898 cm
+q
+BT 1 0 0 1 2 14.3 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 14.3 Tm /F1 9.3 Tf 11.8 TL .5 0 Td (Membangun halaman manajemen user dan hak akses untuk 35 role \(termasuk admin\), serta master data) Tj T* -0.5 0 Td (profil.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 71 483.6898 cm
+q
+BT 1 0 0 1 2 14.3 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 14.3 Tm /F1 9.3 Tf 11.8 TL .5 0 Td (Mengintegrasikan frontend dengan REST API dan mengerjakan fitur aktif/nonaktif akun pegawai \(soft) Tj T* -0.5 0 Td (delete\) di backend Nest.js \(TypeScript\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 71 462.6898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F2 10.5 Tf 13 TL (PROYEK) Tj T* ET
+Q
+Q
+q
+1 0 0 1 71 461.0898 cm
+q
+.6 w
+1 J
+.501961 .501961 .501961 RG
+n 0 0 m 453.2756 0 l S
+Q
+Q
+q
+1 0 0 1 71 445.2898 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F2 9.3 Tf 11.8 TL (Modul Pengajuan Akademik Mahasiswa, Sistem UCL \(Skripsi\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 363.2756 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 9.3 Tf 11.8 TL 40.3659 0 Td (2025 - 2026) Tj T* -40.3659 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 71 433.4898 cm
+q
+.333333 .333333 .333333 rg
+BT 1 0 0 1 0 2.5 Tm /F1 9.3 Tf 11.8 TL (Next.js, Tailwind CSS, Express.js, Sequelize, PostgreSQL) Tj T* ET
+Q
+Q
+q
+1 0 0 1 71 409.8898 cm
+q
+BT 1 0 0 1 2 14.3 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 14.3 Tm /F1 9.3 Tf 11.8 TL .5 0 Td (Mengembangkan modul pengajuan surat cuti dan pengunduran diri yang terintegrasi dengan sistem UCL) Tj T* -0.5 0 Td (dan sudah di-deploy ke production.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 71 386.2898 cm
+q
+BT 1 0 0 1 2 14.3 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 14.3 Tm /F1 9.3 Tf 11.8 TL .5 0 Td (Merancang dua alur disposisi berbeda antara tata usaha program studi dan ketua program studi, dengan) Tj T* -0.5 0 Td (pelacakan status dan riwayat perubahan.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 71 362.6898 cm
+q
+BT 1 0 0 1 2 14.3 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 14.3 Tm /F1 9.3 Tf 11.8 TL .5 0 Td (Mengimplementasikan tanda tangan elektronik berbasis goresan dan threaded chat untuk koordinasi revisi) Tj T* -0.5 0 Td (surat.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 71 341.6898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F2 10.5 Tf 13 TL (KEAHLIAN) Tj T* ET
+Q
+Q
+q
+1 0 0 1 71 340.0898 cm
+q
+.6 w
+1 J
+.501961 .501961 .501961 RG
+n 0 0 m 453.2756 0 l S
+Q
+Q
+q
+1 0 0 1 71 324.2898 cm
+q
+BT 1 0 0 1 0 2.5 Tm 11.8 TL /F2 9.3 Tf 0 0 0 rg (Frontend:) Tj /F1 9.3 Tf ( HTML, CSS, JavaScript, React.js, Next.js, Tailwind CSS, Bootstrap) Tj T* ET
+Q
+Q
+q
+1 0 0 1 71 312.4898 cm
+q
+BT 1 0 0 1 0 2.5 Tm 11.8 TL /F2 9.3 Tf 0 0 0 rg (Integrasi:) Tj /F1 9.3 Tf ( REST API, Git) Tj T* ET
+Q
+Q
+q
+1 0 0 1 71 300.6898 cm
+q
+BT 1 0 0 1 0 2.5 Tm 11.8 TL /F2 9.3 Tf 0 0 0 rg (Backend \(dasar\):) Tj /F1 9.3 Tf ( Nest.js \(TypeScript\), Express.js, Sequelize, PostgreSQL, SQL) Tj T* ET
+Q
+Q
+q
+1 0 0 1 71 279.6898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F2 10.5 Tf 13 TL (SERTIFIKASI DAN PELATIHAN) Tj T* ET
+Q
+Q
+q
+1 0 0 1 71 278.0898 cm
+q
+.6 w
+1 J
+.501961 .501961 .501961 RG
+n 0 0 m 453.2756 0 l S
+Q
+Q
+q
+1 0 0 1 71 262.2898 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F2 9.3 Tf 11.8 TL (Fundamental of Assistant Web Developer - Nasional \(DTS 2026\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 363.2756 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 9.3 Tf 11.8 TL 25.9137 0 Td (Mar - Des 2026) Tj T* -25.9137 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 71 250.4898 cm
+q
+.333333 .333333 .333333 rg
+BT 1 0 0 1 0 2.5 Tm /F1 9.3 Tf 11.8 TL (Digital Talent Academy | Pusat Pengembangan Talenta Digital, Kemkomdigi | 11,5 jam) Tj T* ET
+Q
+Q
+q
+1 0 0 1 71 238.6898 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F2 9.3 Tf 11.8 TL (Intermediate Junior Web Developer \(DTS 2025\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 363.2756 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 9.3 Tf 11.8 TL 50.1867 0 Td (Sep 2025) Tj T* -50.1867 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 71 226.8898 cm
+q
+.333333 .333333 .333333 rg
+BT 1 0 0 1 0 2.5 Tm /F1 9.3 Tf 11.8 TL (Vocational School Graduate Academy | Pusat Pengembangan Talenta Digital, Kemkomdigi | 54 jam) Tj T* ET
+Q
+Q
+q
+1 0 0 1 71 215.0898 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F2 9.3 Tf 11.8 TL (Belajar Dasar Structured Query Language \(SQL\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 363.2756 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 9.3 Tf 11.8 TL 50.1867 0 Td (Agu 2024) Tj T* -50.1867 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 71 203.2898 cm
+q
+.333333 .333333 .333333 rg
+BT 1 0 0 1 0 2.5 Tm /F1 9.3 Tf 11.8 TL (Dicoding Indonesia | Berlaku hingga Agu 2027) Tj T* ET
+Q
+Q
+ 
+
+endstream
 endobj
 8 0 obj
 <<
-/PageMode /UseNone /Pages 10 0 R /Type /Catalog
+/F1 9 0 R
+/F2 10 0 R
 >>
 endobj
 9 0 obj
 <<
-/Author (Muhammad Ridwan) /CreationDate (D:20261216134740+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261216134740+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (\(unspecified\)) /Title (CV Muhammad Ridwan) /Trapped /False
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 10 0 obj
 <<
-/Count 1 /Kids [ 7 0 R ] /Type /Pages
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 11 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2394
+/Author (Muhammad Ridwan)
+/CreationDate (D\07220261216134740\05300\04700\047)
+/Creator (\050unspecified\051)
+/Keywords ()
+/ModDate (D\07220261216134740\05300\04700\047)
+/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Subject (\050unspecified\051)
+/Title (CV Muhammad Ridwan)
+/Trapped /False
 >>
-stream
-Gb!#]>?BQM&q9"Fe>&FA']!WhBh]#SZ!drZG0c\r93Z/t7b?m*LLEu-r)QIrOGte.DDNHSQMOW^rRFtVG7;jga!gr[@t<SCHoa.#0O\r'L99.5R)@&*i/[u8l8cYp"%O:?7me8I%=6F;<sL_9W2IOa0hu;3WN3#B@Nr]F[=L1P@f%@"hRQmT3$nZ2Z/CWfLTn:B`G]_&h$mHcN^)86\@/9d(2-b=#Bi=UD)*uH[*!o]Aec@*g9<9T*,;?,(fZ6`0hGhds'!Bp7@Kjgn-a1qa"iXJlWUlRcc>9"jUW\V:!dX\@qoUmEgp?%961Q$D)oYV["c!crIeLqP)ol!;:^2*af!:8_S@4]>CK_[HnC[RTCrcF>O<g"5)hC^A[RHNk-_d6)%@D:EDc1U$&5Usj!ImNced4EibUOH`YY*Z>F.$6Res>Z0&0n$[fan&NKJ"lmcW-R5uJ,O_0.BS*&oQ77,U5"fc:JYq[);bJMu57T\_+nPPg4`!<i$BNREc+Lh%b78\d,i6,SA00MQF_*g<+J"Km+#b8FF\JUMs&K9?uCbg]-N@f..nGY+'`9RnBKiNWg5-8N7b9)Mr+'bFcn$i4N+4X0t._*h%.S;.Ko8WM%@,QWmED40H?"9cjsPf7)TM)-S;[#H^V&HnCVV#6Mm1Y$::BgA"Q:q0#25feJW!SdKb@'X65:03qkoI#2/'nS1B`V`dbh?(]`dsb`fP4B1=3Eo+l8n44+&$^Vte9153$KXo&(AA^>I*T#;K7cMp`WU;tCL-.CS\^M:\0$6f-Pr!2A30$GT^+GVmnFC-lO?a->$k*H_4umTG6kaTmcXAW$eZU._`S_d-N^0g"D2E^"c0W>C3pWsbH9TFcE`Kd"hh9JB2ha1WLG4S@?iP&RVB3VeE_U&M3qc.kO/*)P\j4>?[ukd\]@G="En/(n^UlUE[ND[]0T-XVI2Qpp=^-'eckpZQ^BjGk$u],Vh'ea=6*EAo6?JBk@BQD-go,^"g?/H+(+0O.UF_0"u@I!p^Ea'!Vdj[<bIgm7Q%#9!c1P<_Do.kluLBKh#EhU3ZHDckM:FF%*`BUJ&Ap>>^$]NhC5Z-9:%=]MZ@d.Np+V7:Ym[sE,V9*7T4Rh;p"*.:4:$nh9)d1a0)di*4nM3Y?+f=;\I5DYtUF#$@s7,$1e#;3(Op$Rgi%L/2<W[1j=-W=0+3V@u@g:ijNM>7Y`p+V1<mTFf)1u-YOd9>f4-&h`n!->"k"*RiCKg3*gbtdDX6RC<0Ej5>K[4jIBb'Kfd_j%^G+tHD:uK4oT@&8jL=@R1^QkaH8jongG4C"(Gf7Ekff\&>MWQOq]EeJj`$H%7U)7IJ@(9og-3Y2Rcf^`U7qHFc69h4i^oM96#kU$C$%_[5A7fJI*eUq.2S%dthH9d,QlB,`#TDIFq$qnXQP>ji-/J4H;i`j67#E8\-[phI>fc.lP`'LARcTeguH=:4rk#fFjSg.7W&L?W5X\rr)`9XF#EVSZ8,q4!.\WT%5+a*?A$MRLX'%k#0WQZ';UIlYUEDFXk:m$t7O(6hGit]KVk`R;j]EdGiP<,`UIVBHJj*Ofpb;^<\mgUlY4hreG+Z6e.)&:h2F38s]3KDAJ)"2.U<L1:')1,/)O^Yi,[],GuiqbPInBSiB]rJ.\:\O9u*Sk:B=g;qr;&s+"!u&b)(SJL!KW.A-be9@7OP\8"Ttnqpp@;AKm0edkG(jWOgW`i?$Q]o#-IF1LnV?\P_d=O;m!L"&qA=dDC,ZTE2gS!6c&Qak0Od<#')XH+q[E>GOrRTK/--V9t?<Ifio1sE5?+;q.d.Q.?mO&XrK.$sN_VashhphOua/Attcnpi"nJt2hYI;"IEJ`cCifZ#H,a6[@7F[#1V(KjtO!cM4-/CT(-7e5LJZ7Z@mRsS==oZr6aNW&1Zf>[Qu?h3#3nro;<\R4[Y53sH5=p&sQ`%W-(rKkd#DO@?@mY;1N1R<7=T^1uJnN7bNCH[<mRIKO[(0`8bK703*jr"=*?[#Q`F"hnDB"aD/`Un75)gbMNN%a,[A3O<n^NP7^*":^2`27=!X:.//H:A5cMBKT`Yu$\nW>cbRI[':kE.Jj!eHtEM2o1-=OsTQFKhOuU):mq70[>N\@"P;:/N'ocWCm\gNrHJ%BYmeD7;P76FX&[8Q$0fq?Z:je0&OD8.f0dU`q3\/j"QGpI)H&?d<FN7`1:kRL3jL2:7s"QG[_smEXL]7_G\+#LDg<@4+[HVbo"#2&8\M$lL!JDmbE9?D;K9IIf'//qBR`#_=Q8m)Sm:=."s?YYCM4757%J1q:I4j@oQ^BR!]RdlepkE"fgX^4MFJ2mpWBe$ckp\s,j*A$jksZ<(O6#J-=\Cd-I/4JY/\'>/<$%dY%t)0&2L:O%:[-N=@B>Q+;O<keP%7!O+hMa8~>endstream
 endobj
 xref
 0 12
 0000000000 65535 f 
-0000000061 00000 n 
-0000000102 00000 n 
-0000000209 00000 n 
-0000000321 00000 n 
-0000000504 00000 n 
-0000000682 00000 n 
-0000000860 00000 n 
-0000001095 00000 n 
-0000001164 00000 n 
-0000001451 00000 n 
-0000001511 00000 n 
+0000000015 00000 n 
+0000000083 00000 n 
+0000000142 00000 n 
+0000000371 00000 n 
+0000000572 00000 n 
+0000000765 00000 n 
+0000000958 00000 n 
+0000008885 00000 n 
+0000008927 00000 n 
+0000009034 00000 n 
+0000009147 00000 n 
 trailer
 <<
-/ID 
-[<f118c5916ff375ee0a3d281aac029e3e><f118c5916ff375ee0a3d281aac029e3e>]
-% ReportLab generated PDF document -- digest (opensource)
-
-/Info 9 0 R
-/Root 8 0 R
 /Size 12
+/Root 1 0 R
+/Info 11 0 R
+/ID [ <f118c5916ff375ee0a3d281aac029e3e> <f118c5916ff375ee0a3d281aac029e3e> ]
 >>
 startxref
-3997
+9471
 %%EOF
