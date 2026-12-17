@@ -9,15 +9,9 @@ export default function Home() {
       <div id="home">
         <Hero />
       </div>
-      <div id="work">
-        <Projects />
-      </div>
-      <div id="about">
-        <About />
-      </div>
-      <div id="footer">
-        <Footer />
-      </div>
+      <Projects />
+      <About />
+      <Footer />
     </main>
   );
 }

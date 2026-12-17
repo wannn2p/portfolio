@@ -13,7 +13,7 @@ export const PROJECTS = [
       "Threaded chat for coordinating letter revisions.",
       "In-browser signature pad (canvas-based) for document sign-off."
     ],
-    status: "Status: integrated into the running UCL system; user testing not yet conducted.",
+    status: "Status: deployed to the university's production system; user testing not yet conducted.",
     footnote: "Built within the existing UCL system; my contribution is the request module. Screenshots use dummy data.",
     repoLink: "", // TODO: I will fill in the link to my pull request or module folder after verifying it
     images: ["/projects/ucl/ucl-dashboard.webp"],
@@ -29,9 +29,9 @@ export const PROJECTS = [
       "A web-based e-office platform for managing a faculty's incoming and outgoing correspondence.",
     features: [
       "Statistics dashboard — letter volume (internal / external) for incoming and outgoing mail.",
-      "User management — user list and role-based access control.",
+      "Built the UI for user and access management, with full CRUD for 35 dynamic roles.",
       "Master data — institutional profile management.",
-      "Backend (co-developed with Nest.js): CRUD for letters, master data, and user management.",
+      "Backend (Nest.js): employee account activation and deactivation using soft delete. Deactivated users are blocked from access and excluded from letter recipient options, while their history is preserved.",
     ],
     images: ["/projects/eoffice/eoffice-project.webp"],
     isPrivate: true,
